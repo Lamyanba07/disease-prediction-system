@@ -13,7 +13,7 @@ Final year B.Tech CSE major project, Gulzar Group of Institutes (IKGPTU).
 
 ## Screenshots
 
-| Home | Symptom intake |
+| Home | Manual Symptom intake | Guided Symptom intake |
 |---|---|
 | ![Home](docs/home.png) | ![Manual Intake](docs/manual.png) | ![Guided Intake](docs/guided.png) |
 
