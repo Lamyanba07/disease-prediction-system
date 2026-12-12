@@ -50,7 +50,7 @@ Accuracy of the LightGBM model when only some symptoms are known:
 | 5 | 93.60% |
 | 10 | 97.67% |
 
-The full confusion matrix and metrics (TPR, TNR, PPV, NPV, FPR, FNR, FDR) are in the notebook / report: [docs/ModelComparison.xlsx].
+The full confusion matrix and metrics (TPR, TNR, PPV, NPV, FPR, FNR, FDR) are in the notebook / report: [Model comparison (xlsx)](docs/ModelComparison.xlsx).
 
 ## Project Structure
 
