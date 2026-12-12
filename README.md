@@ -38,9 +38,9 @@ Final year B.Tech CSE major project, Gulzar Group of Institutes (IKGPTU).
 
 | Model | Full-evidence accuracy |
 |---|---|
-| **LightGBM** | **99.73%** (macro F1 99.67%) |
-| SVM (linear, SGD) | 99.38% |
-| CNN | [add CNN accuracy] |
+| **LightGBM** | **99.75%** (macro F1 99.67%) |
+| SVM (linear, SGD) | 99.51% |
+| CNN | 99.70% |
 
 Accuracy of the LightGBM model when only some symptoms are known:
 
